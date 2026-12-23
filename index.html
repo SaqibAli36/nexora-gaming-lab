@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexora Gaming Lab — Games, downloads and creator partnerships</title>
+<meta name="description" content="Nexora Gaming Lab builds games for Android, iOS and PC. Download our latest builds, follow our releases and apply to our creator partnership program.">
+<meta name="theme-color" content="#050506">
+<meta property="og:title" content="Nexora Gaming Lab">
+<meta property="og:description" content="Games for Android, iOS and PC. Download builds and join the creator partnership program.">
+<meta property="og:image" content="assets/logo.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Nexora Gaming Lab home">
+    <img src="assets/favicon.png" alt="" width="36" height="36">
+    <span>Nexora</span>
+  </a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#games">Games</a>
+    <a href="#downloads">Downloads</a>
+    <a href="#partners">Creators</a>
+    <a href="#team">Team</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <h1>We build games<br>that cut through.</h1>
+    <p>Nexora Gaming Lab is an independent studio making games for Android, iOS and PC. Grab the latest builds here, or team up with us as a creator.</p>
+    <div class="hero-actions">
+      <a class="btn btn-red" href="#downloads">Download games</a>
+      <a class="btn btn-ghost" href="#partners">Become a partner</a>
+    </div>
+  </div>
+  <img class="hero-logo" src="assets/logo.jpg" alt="Nexora Gaming Lab logo: a ninja leaping in front of a red N" width="900" height="900">
+</section>
+
+<!-- GAMES -->
+<section class="section" id="games">
+  <div class="section-head">
+    <h2>Our games</h2>
+    <p>Everything we have shipped or are building. Tap a card to see platforms and get the build.</p>
+  </div>
+  <div class="cards" id="gameGrid"></div>
+</section>
+
+<!-- DOWNLOADS -->
+<section class="section dark" id="downloads">
+  <div class="section-head">
+    <h2>Download center</h2>
+    <p>Pick your device. Every file is hosted by us and listed with its version and size.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Platform">
+    <button role="tab" aria-selected="true" data-tab="android">Android</button>
+    <button role="tab" aria-selected="false" data-tab="pc">PC</button>
+    <button role="tab" aria-selected="false" data-tab="ios">iOS</button>
+    <button role="tab" aria-selected="false" data-tab="other">Other files</button>
+  </div>
+  <div class="dl-list" id="dlList" role="tabpanel"></div>
+  <p class="note" id="dlNote"></p>
+</section>
+
+<!-- PARTNERS -->
+<section class="section" id="partners">
+  <div class="split">
+    <div>
+      <div class="section-head left">
+        <h2>Creator partnership program</h2>
+        <p>Stream, review or make content about our games and get paid, featured and given early access. We work with creators of every size.</p>
+      </div>
+      <ul class="perks">
+        <li><b>Early builds</b> Play unreleased games before the public and show them first.</li>
+        <li><b>Revenue share</b> Earn from installs and in-game purchases through your own code.</li>
+        <li><b>Your name in the game</b> Top partners get a custom skin, character or in-game shout-out.</li>
+        <li><b>Direct line to the team</b> Send feedback straight to the founders and see it shipped.</li>
+      </ul>
+      <div class="tiers">
+        <div class="tier"><h3>Scout</h3><p>Under 10K followers</p><span>Early access and a creator badge</span></div>
+        <div class="tier tier-mid"><h3>Blade</h3><p>10K to 100K followers</p><span>Revenue share and a custom promo code</span></div>
+        <div class="tier"><h3>Shogun</h3><p>100K+ followers</p><span>Paid campaigns and in-game collaboration</span></div>
+      </div>
+    </div>
+    <form class="form" id="partnerForm">
+      <h3>Apply in two minutes</h3>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Main platform
+        <select name="platform" required>
+          <option value="">Choose one</option>
+          <option>YouTube</option><option>TikTok</option><option>Instagram</option>
+          <option>Facebook</option><option>Twitch</option><option>Other</option>
+        </select>
+      </label>
+      <label>Channel or profile link<input name="link" type="url" placeholder="https://" required></label>
+      <label>Followers or subscribers<input name="followers" inputmode="numeric" placeholder="e.g. 25000" required></label>
+      <label>Why do you want to partner with Nexora?<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn btn-red" type="submit">Send application</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section dark" id="team">
+  <div class="section-head">
+    <h2>The founders</h2>
+    <p>Two CEOs, one lab. We design, build and ship every game ourselves.</p>
+  </div>
+  <div class="ceos">
+    <article class="ceo">
+      <div class="portrait small"><img src="assets/saqib.png" alt="Saqib Ali" loading="lazy" width="600" height="600"></div>
+      <h3>Saqib Ali</h3>
+      <p>Co-founder and CEO</p>
+    </article>
+    <article class="ceo">
+      <div class="portrait"><img src="assets/abu.png" alt="Abu Hurrara Javed" loading="lazy" width="433" height="571"></div>
+      <h3>Abu Hurrara Javed</h3>
+      <p>Co-founder and CEO</p>
+    </article>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="contact">
+    <div>
+      <h2>Talk to us</h2>
+      <p>Press, bug reports, partnerships or just a hello. We read every email.</p>
+      <a class="mail" href="mailto:nexora.gaming.lab@gmail.com">nexora.gaming.lab@gmail.com</a>
+    </div>
+    <div class="socials" id="socials"></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <img src="assets/favicon.png" alt="" width="28" height="28">
+  <span>© <span id="yr"></span> Nexora Gaming Lab. All rights reserved.</span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script src="js/engine3d.js"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
